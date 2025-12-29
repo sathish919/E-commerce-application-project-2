@@ -1,0 +1,7 @@
+{
+  "name": "NexusStore - Advanced AI-Powered E-Commerce",
+  "description": "A comprehensive full-stack e-commerce platform featuring an AI shopping assistant, real-time product management, and a robust admin dashboard. Built with React, Tailwind CSS, and integrated with Gemini for intelligent product recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
